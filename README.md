@@ -1,6 +1,6 @@
 # Jackbox Party Pack 11 em português
 
-Tradução e dublagem de fã, **não oficial**, em português do Brasil para **The Jackbox Party Pack 11** (PC, Steam). **A dublagem foi gerada por inteligência artificial e pode ter erros** de pronúncia, entonação ou tradução.
+Tradução e dublagem de fã, **não oficial**, em português do Brasil para **The Jackbox Party Pack 11** (PC, Steam). **Os textos foram traduzidos com ajuda de inteligência artificial e a dublagem foi gerada por ela, então pode ter erros** de pronúncia, entonação ou tradução.
 
 *[English below](#english)*
 
@@ -44,7 +44,7 @@ The Jackbox Party Pack 11, seus nomes, personagens, arte e textos pertencem à J
 
 # English
 
-Unofficial Brazilian Portuguese fan translation and dub for **The Jackbox Party Pack 11** (PC, Steam).
+Unofficial Brazilian Portuguese fan translation and dub for **The Jackbox Party Pack 11** (PC, Steam). The text was translated with the help of AI and the dub is AI generated, so expect some mistakes.
 
 **You need an original Steam copy of the game.** Close it, download `Jackbox11-PTBR-Instalador.exe` from **Releases**, run it and click **Install**. Run it again to restore the original.
 
