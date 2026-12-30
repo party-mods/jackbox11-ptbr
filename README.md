@@ -35,7 +35,7 @@ As vozes foram criadas com inteligência artificial (ElevenLabs), sem imitar os 
 - A partir da 1.18, ao abrir, o instalador procura uma versão nova nesta página e se atualiza sozinho. Ele não envia nada do seu PC.
 - Uma atualização da Steam ou *Verificar integridade* remove a tradução. Rode o instalador de novo.
 - Se o jogo mudar de versão, o instalador avisa e não mexe em nada.
-- Usa também o mod de [mais jogadores](https://github.com/party-mods/jackbox-more-players)? Depois de instalar ou atualizar a tradução, rode o instalador dele de novo.
+- Funciona junto com o mod de [mais jogadores](https://github.com/party-mods/jackbox-more-players), em qualquer ordem. O instalador mostra se ele está no jogo e o mantém.
 - Achou um erro? Abra uma *issue* com um print e o nome do jogo.
 
 ## Direitos
@@ -52,7 +52,7 @@ Unofficial Brazilian Portuguese fan translation and dub for **The Jackbox Party 
 
 The installer contains no game files: only the voices made for this translation and the text differences, applied to the copy you own. Voices are AI generated (ElevenLabs) and do not imitate the original cast. Contains strong language.
 
-If you also use the [More Players](https://github.com/party-mods/jackbox-more-players) mod, run its installer again after installing or updating this translation.
+It works together with the [More Players](https://github.com/party-mods/jackbox-more-players) mod, in any order. The installer shows if it is there and keeps it.
 
 Not affiliated with or endorsed by Jackbox Games. All game content belongs to its owners, and anything will be changed or removed at their request.
 
