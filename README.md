@@ -32,6 +32,7 @@ As vozes foram criadas com inteligência artificial (ElevenLabs), sem imitar os 
 
 ## Bom saber
 
+- A partir da 1.18, ao abrir, o instalador procura uma versão nova nesta página e se atualiza sozinho. Ele não envia nada do seu PC.
 - Uma atualização da Steam ou *Verificar integridade* remove a tradução. Rode o instalador de novo.
 - Se o jogo mudar de versão, o instalador avisa e não mexe em nada.
 - Usa também o mod de [mais jogadores](https://github.com/party-mods/jackbox-more-players)? Depois de instalar ou atualizar a tradução, rode o instalador dele de novo.
