@@ -25,7 +25,7 @@ O instalador não contém arquivos do jogo. Ele leva só as vozes feitas para a 
 | Doominate | Sim | Sim |
 | Cookie Haus | Sim | Sim |
 | Suspectives | Sim | Sim |
-| Legends of Trivia | Sim, com perguntas brasileiras somadas às originais | Sim, menos as 5 músicas cantadas |
+| Legends of Trivia | Sim, com mais de 900 perguntas: originais adaptadas, brasileiras, cultura nerd e futebol | Sim, menos as 5 músicas cantadas |
 | Hear Say | Sim | Usa a voz dos jogadores |
 
 As vozes foram criadas com inteligência artificial (ElevenLabs), sem imitar os atores originais. O humor foi adaptado para o Brasil e **tem palavrão**: não é para crianças.
@@ -34,6 +34,7 @@ As vozes foram criadas com inteligência artificial (ElevenLabs), sem imitar os 
 
 - Uma atualização da Steam ou *Verificar integridade* remove a tradução. Rode o instalador de novo.
 - Se o jogo mudar de versão, o instalador avisa e não mexe em nada.
+- Usa também o mod de [mais jogadores](https://github.com/party-mods/jackbox-more-players)? Depois de instalar ou atualizar a tradução, rode o instalador dele de novo.
 - Achou um erro? Abra uma *issue* com um print e o nome do jogo.
 
 ## Direitos
@@ -49,6 +50,8 @@ Unofficial Brazilian Portuguese fan translation and dub for **The Jackbox Party 
 **You need an original Steam copy of the game.** Close it, download `Jackbox11-PTBR-Instalador.exe` from **Releases**, run it and click **Install**. Run it again to restore the original.
 
 The installer contains no game files: only the voices made for this translation and the text differences, applied to the copy you own. Voices are AI generated (ElevenLabs) and do not imitate the original cast. Contains strong language.
+
+If you also use the [More Players](https://github.com/party-mods/jackbox-more-players) mod, run its installer again after installing or updating this translation.
 
 Not affiliated with or endorsed by Jackbox Games. All game content belongs to its owners, and anything will be changed or removed at their request.
 
