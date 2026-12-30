@@ -25,7 +25,7 @@ O instalador não contém arquivos do jogo. Ele leva só as vozes feitas para a 
 | Doominate | Sim | Sim |
 | Cookie Haus | Sim | Sim |
 | Suspectives | Sim | Sim |
-| Legends of Trivia | Sim, com mais de 900 perguntas: originais adaptadas, brasileiras, cultura nerd e futebol | Sim, menos as 5 músicas cantadas |
+| Legends of Trivia | Sim, com 925 perguntas: originais adaptadas, brasileiras, cultura nerd, anime e futebol | Sim, menos as 5 músicas cantadas |
 | Hear Say | Sim | Usa a voz dos jogadores |
 
 As vozes foram criadas com inteligência artificial (ElevenLabs), sem imitar os atores originais. O humor foi adaptado para o Brasil e **tem palavrão**: não é para crianças.
